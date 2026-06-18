@@ -1,0 +1,61 @@
+nav {
+  padding: 8px;
+}
+
+.container-main {
+  min-height: 90vh;
+  max-width: 100%;
+  width: 1200px;
+  margin: auto;
+}
+
+.nav-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 auto;
+  max-width: 1200px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-left img {
+  height: 40px;
+  margin-right: 8px;
+}
+
+.nav-right {
+  display: flex;
+  gap: 8px;
+}
+
+.nav-right a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 40px;
+  background-color: #cecece;
+}
+
+.signup-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 12px;
+}
